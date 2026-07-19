@@ -18,4 +18,4 @@ cd SteamMachineFX-Installer && sudo ./install.sh
 Your Steam Machine's LED strip can now be controlled by my other SteamMachineFX-* mods.
 
 ## Mod List
-(Slay The Spire 2)[https://github.com/JordanOsterberg/SteamMachineFX-SLS2]
+[Slay The Spire 2](https://github.com/JordanOsterberg/SteamMachineFX-SLS2)
