@@ -1,0 +1,14 @@
+[Unit]
+Description=SteamMachineFX LED Broker Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/deck/steam-machine-fx-broker/
+ExecStart=/home/deck/steam-machine-fx-broker/monitor.sh
+Restart=always
+RestartSec=1
+User=deck
+
+[Install]
+WantedBy=multi-user.target
