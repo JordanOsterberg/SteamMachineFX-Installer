@@ -19,3 +19,5 @@ Your Steam Machine's LED strip can now be controlled by my other SteamMachineFX-
 
 ## Mod List
 [Slay The Spire 2](https://github.com/JordanOsterberg/SteamMachineFX-SLS2)
+
+[Hollow Knight](https://github.com/JordanOsterberg/SteamMachineFX-HollowKnight)
